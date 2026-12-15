@@ -3,7 +3,7 @@
   <groupId>com.blinklink.platform</groupId>
   <artifactId>blinklink-compose-spec</artifactId>
   <versioning>
-    <release>1.0.0-draft.87</release>
+    <release>1.0.0-draft.88</release>
     <versions>
       <version>1.0.0-draft.6</version>
       <version>1.0.0-draft.7</version>
@@ -73,7 +73,8 @@
       <version>1.0.0-draft.85</version>
       <version>1.0.0-draft.86</version>
       <version>1.0.0-draft.87</version>
+      <version>1.0.0-draft.88</version>
     </versions>
-    <lastUpdated>20261214083908</lastUpdated>
+    <lastUpdated>20261215083618</lastUpdated>
   </versioning>
 </metadata>
